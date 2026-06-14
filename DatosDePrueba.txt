@@ -1,0 +1,206 @@
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+CODIGO		NOMBRE		DEPARTAMENTO		MUNICIPIO		TIPO DE TARIFA		KILOVATIOS CONSUMIDOS		MES		AÑO		MONTO A PAGAR
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+003		Juan Pérez Hernández		Cuscatlán		Cuscatlán Norte		Residencial		1763.3		Julio		2024		211.60
+004		José Morales Reyes		Santa Ana		Santa Ana Norte		Residencial		230.9		Marzo		2025		27.71
+005		José Flores Castro		San Vicente		San Vicente Norte		Comercial		567.4		Enero		2026		102.13
+006		Diana Mendoza García		La Unión		La Unión Norte		Industrial		1295.6		Octubre		2026		323.90
+007		José Vásquez Castro		Usulután		Usulután Norte		Industrial		1294.8		Noviembre		2027		323.70
+008		Laura Castro Cruz		Cabañas		Cabañas Este		Residencial		1702.3		Noviembre		2025		204.28
+009		Carlos Mendoza Torres		Sonsonate		Sonsonate Norte		Comercial		707.0		Julio		2024		127.26
+010		Claudia Vásquez Morales		Ahuachapán		Ahuachapán Norte		Residencial		1193.1		Noviembre		2026		143.17
+011		José Cruz Ramírez		Cuscatlán		Cuscatlán Sur		Industrial		1027.0		Enero		2026		256.75
+012		Sergio Ramírez Mendoza		Sonsonate		Sonsonate Centro		Residencial		1984.3		Agosto		2027		238.12
+013		Claudia Martínez Hernández		Sonsonate		Sonsonate Este		Comercial		426.7		Mayo		2026		76.81
+014		Patricia Castro Castro		Ahuachapán		Ahuachapán Centro		Residencial		1254.3		Septiembre		2026		150.52
+015		Carlos González Castro		Ahuachapán		Ahuachapán Sur		Industrial		786.0		Septiembre		2027		196.50
+016		José Morales Torres		La Paz		La Paz Oeste		Residencial		1514.1		Junio		2027		181.69
+017		Fernando Hernández Pérez		Cuscatlán		Cuscatlán Norte		Residencial		1449.5		Noviembre		2025		173.94
+018		Fernando Ramírez González		La Unión		La Unión Sur		Industrial		161.5		Septiembre		2027		40.38
+019		Pedro Flores López		Usulután		Usulután Este		Comercial		1563.5		Julio		2026		281.43
+020		Miguel Morales Rodríguez		Usulután		Usulután Oeste		Residencial		1614.4		Julio		2027		193.73
+021		María López Reyes		Usulután		Usulután Norte		Residencial		731.6		Diciembre		2027		87.79
+022		Ricardo Castro Hernández		Sonsonate		Sonsonate Oeste		Industrial		683.5		Septiembre		2025		170.88
+023		Diana Rodríguez Cruz		La Libertad		La Libertad Norte		Industrial		713.2		Mayo		2025		178.30
+024		Carmen Morales Torres		Cuscatlán		Cuscatlán Sur		Residencial		1879.6		Febrero		2025		225.55
+025		Laura García Hernández		La Libertad		La Libertad Centro		Comercial		1151.0		Febrero		2026		207.18
+026		Carlos Morales López		Morazán		Morazán Norte		Industrial		314.1		Agosto		2027		78.53
+027		Rosa Hernández Torres		San Miguel		San Miguel Norte		Industrial		1740.9		Junio		2027		435.23
+028		Juan López Hernández		Morazán		Morazán Sur		Industrial		1237.9		Agosto		2026		309.48
+029		Marta Rodríguez Martínez		San Salvador		San Salvador Norte		Comercial		755.6		Noviembre		2027		136.01
+030		Diana Cruz García		Morazán		Morazán Norte		Comercial		718.9		Abril		2025		129.40
+031		Rosa Martínez Castro		Cuscatlán		Cuscatlán Norte		Industrial		567.7		Marzo		2027		141.93
+032		Fernando González Flores		Santa Ana		Santa Ana Centro		Comercial		1030.5		Octubre		2026		185.49
+033		María Vásquez Martínez		San Vicente		San Vicente Sur		Comercial		632.1		Agosto		2026		113.78
+034		Juan Reyes Torres		La Unión		La Unión Norte		Comercial		1147.4		Junio		2025		206.53
+035		Claudia Torres Morales		Ahuachapán		Ahuachapán Norte		Residencial		290.5		Julio		2027		34.86
+036		Miguel Mendoza Martínez		La Paz		La Paz Centro		Industrial		326.0		Junio		2025		81.50
+037		Andrés Martínez Reyes		Cabañas		Cabañas Oeste		Industrial		1559.9		Mayo		2024		389.98
+038		Diana Vásquez Ramírez		San Miguel		San Miguel Centro		Residencial		1749.6		Mayo		2025		209.95
+039		Jorge Cruz Castro		Ahuachapán		Ahuachapán Centro		Industrial		75.3		Noviembre		2025		18.82
+040		Carmen Martínez Torres		Cabañas		Cabañas Este		Residencial		1539.5		Septiembre		2025		184.74
+041		Ricardo Mendoza Reyes		La Libertad		La Libertad Oeste		Comercial		1079.2		Febrero		2027		194.26
+042		Andrés Torres García		Cabañas		Cabañas Oeste		Residencial		1289.2		Julio		2027		154.70
+043		Claudia Rodríguez Martínez		San Vicente		San Vicente Norte		Comercial		1535.3		Julio		2026		276.35
+044		Miguel Mendoza López		La Libertad		La Libertad Este		Residencial		1955.0		Enero		2025		234.60
+045		Carmen González Vásquez		Ahuachapán		Ahuachapán Sur		Residencial		853.8		Junio		2024		102.46
+046		María Ramírez Castro		San Miguel		San Miguel Oeste		Comercial		1858.0		Mayo		2024		334.44
+047		Ricardo Morales García		Cabañas		Cabañas Este		Residencial		1509.9		Marzo		2027		181.19
+048		Juan Castro Ramírez		Cabañas		Cabañas Oeste		Industrial		1844.1		Julio		2025		461.02
+049		Rosa González Mendoza		La Unión		La Unión Sur		Residencial		609.2		Agosto		2024		73.10
+050		Miguel Rodríguez Reyes		La Unión		La Unión Norte		Comercial		1126.0		Enero		2027		202.68
+051		Laura Cruz Flores		San Salvador		San Salvador Oeste		Residencial		811.6		Enero		2024		97.39
+052		Laura Rodríguez Morales		San Miguel		San Miguel Norte		Residencial		1572.0		Abril		2027		188.64
+053		Luis Castro López		La Paz		La Paz Este		Residencial		1710.1		Enero		2025		205.21
+054		Carlos Morales Martínez		Santa Ana		Santa Ana Este		Residencial		477.2		Julio		2025		57.26
+055		Rosa Martínez Martínez		Sonsonate		Sonsonate Norte		Residencial		949.6		Febrero		2025		113.95
+056		María Cruz Reyes		Morazán		Morazán Sur		Residencial		1643.0		Abril		2027		197.16
+057		Diana López González		Usulután		Usulután Este		Residencial		618.8		Noviembre		2027		74.26
+058		Fernando Ramírez Martínez		Ahuachapán		Ahuachapán Norte		Industrial		176.0		Abril		2026		44.00
+059		Juan López Hernández		Morazán		Morazán Norte		Industrial		1794.6		Noviembre		2026		448.65
+060		Jorge Cruz Cruz		Usulután		Usulután Oeste		Residencial		1700.7		Enero		2026		204.08
+061		Fernando Morales Hernández		Morazán		Morazán Sur		Comercial		1037.4		Enero		2026		186.73
+062		Carlos Vásquez Pérez		San Vicente		San Vicente Sur		Comercial		917.2		Febrero		2025		165.10
+063		Rosa González García		La Libertad		La Libertad Costa		Industrial		748.6		Agosto		2026		187.15
+064		Pedro Pérez Vásquez		Ahuachapán		Ahuachapán Centro		Comercial		1471.0		Noviembre		2025		264.78
+065		Carmen Cruz Pérez		Santa Ana		Santa Ana Oeste		Residencial		1999.8		Octubre		2024		239.98
+066		Patricia Rodríguez González		San Salvador		San Salvador Este		Residencial		1833.6		Junio		2025		220.03
+067		Patricia Castro González		San Vicente		San Vicente Norte		Comercial		1062.9		Septiembre		2024		191.32
+068		Pedro Rodríguez Morales		Chalatenango		Chalatenango Norte		Industrial		1739.6		Noviembre		2026		434.90
+069		Claudia Ramírez Hernández		Santa Ana		Santa Ana Norte		Residencial		1257.7		Agosto		2027		150.92
+070		Fernando Pérez López		Cuscatlán		Cuscatlán Sur		Residencial		860.0		Abril		2024		103.20
+071		Jorge López González		Sonsonate		Sonsonate Centro		Industrial		570.0		Marzo		2027		142.50
+072		Ricardo González Hernández		Santa Ana		Santa Ana Centro		Industrial		817.7		Octubre		2024		204.43
+073		Pedro García Flores		Chalatenango		Chalatenango Centro		Industrial		1117.4		Noviembre		2026		279.35
+074		José López Flores		Chalatenango		Chalatenango Sur		Residencial		882.6		Agosto		2024		105.91
+075		Jorge González López		Sonsonate		Sonsonate Este		Industrial		142.3		Abril		2024		35.58
+076		Claudia García Vásquez		San Vicente		San Vicente Sur		Industrial		1643.5		Julio		2026		410.88
+077		Carlos García González		La Paz		La Paz Oeste		Residencial		1880.9		Mayo		2024		225.71
+078		Carmen Martínez López		La Unión		La Unión Sur		Industrial		1074.4		Diciembre		2024		268.60
+079		Jorge Mendoza Vásquez		San Salvador		San Salvador Centro		Industrial		405.8		Noviembre		2027		101.45
+080		Jorge Rodríguez González		Ahuachapán		Ahuachapán Sur		Residencial		346.9		Noviembre		2025		41.63
+081		Marta Flores Cruz		Cabañas		Cabañas Este		Comercial		1426.3		Mayo		2027		256.73
+082		Luis González Hernández		San Vicente		San Vicente Norte		Industrial		1433.0		Septiembre		2024		358.25
+083		Claudia Ramírez Mendoza		Ahuachapán		Ahuachapán Norte		Comercial		627.7		Agosto		2026		112.99
+084		Ricardo Morales García		Sonsonate		Sonsonate Oeste		Residencial		781.0		Octubre		2024		93.72
+085		Sergio Cruz Castro		Usulután		Usulután Norte		Residencial		1813.3		Noviembre		2024		217.60
+086		Juan Vásquez López		Cabañas		Cabañas Oeste		Industrial		1440.0		Agosto		2025		360.00
+087		Laura Mendoza Morales		San Salvador		San Salvador Sur		Industrial		1281.7		Julio		2026		320.43
+088		Diana Mendoza Pérez		La Libertad		La Libertad Sur		Residencial		1471.2		Enero		2025		176.54
+089		Fernando Martínez López		Sonsonate		Sonsonate Norte		Industrial		376.1		Noviembre		2027		94.03
+090		Luis Ramírez Pérez		Morazán		Morazán Norte		Comercial		1025.3		Enero		2027		184.55
+091		Miguel Torres Cruz		Usulután		Usulután Este		Industrial		1295.0		Abril		2024		323.75
+092		Jorge Mendoza Vásquez		San Salvador		San Salvador Norte		Residencial		1293.8		Julio		2024		155.26
+093		Diana Reyes Reyes		Ahuachapán		Ahuachapán Centro		Residencial		124.1		Junio		2026		14.89
+094		Diana Ramírez Mendoza		San Miguel		San Miguel Centro		Industrial		1405.6		Noviembre		2025		351.40
+095		María Pérez López		Usulután		Usulután Oeste		Comercial		444.5		Noviembre		2027		80.01
+096		Jorge Hernández Cruz		Usulután		Usulután Norte		Residencial		574.9		Junio		2026		68.99
+097		Carlos Cruz García		Morazán		Morazán Sur		Residencial		280.3		Marzo		2024		33.64
+098		Andrés Mendoza Castro		Cuscatlán		Cuscatlán Norte		Industrial		1024.1		Abril		2025		256.02
+099		Fernando Ramírez Morales		San Miguel		San Miguel Oeste		Comercial		1487.4		Febrero		2027		267.73
+100		Carlos Cruz Vásquez		Santa Ana		Santa Ana Este		Residencial		551.5		Diciembre		2024		66.18
+101		Fernando Pérez García		Santa Ana		Santa Ana Oeste		Residencial		873.4		Noviembre		2027		104.81
+102		Jorge Reyes Martínez		Cuscatlán		Cuscatlán Sur		Residencial		233.1		Mayo		2027		27.97
+103		Rosa Morales Cruz		San Salvador		San Salvador Oeste		Residencial		699.6		Marzo		2024		83.95
+104		José Reyes Vásquez		Cabañas		Cabañas Este		Comercial		114.3		Abril		2026		20.57
+105		Diana Flores López		San Salvador		San Salvador Este		Industrial		969.8		Abril		2024		242.45
+106		Andrés Mendoza López		La Libertad		La Libertad Norte		Comercial		519.4		Agosto		2025		93.49
+107		Ricardo Pérez García		La Paz		La Paz Centro		Comercial		1588.3		Agosto		2027		285.89
+108		Claudia Torres Castro		San Miguel		San Miguel Norte		Comercial		204.7		Julio		2027		492.62
+109		Ana Morales Vásquez		San Vicente		San Vicente Sur		Industrial		1244.8		Marzo		2025		311.20
+110		María Pérez Castro		Morazán		Morazán Norte		Industrial		916.1		Octubre		2026		229.03
+111		Andrés Ramírez Flores		Sonsonate		Sonsonate Centro		Industrial		513.0		Diciembre		2027		128.25
+112		Carlos Vásquez González		San Salvador		San Salvador Centro		Comercial		1403.7		Marzo		2025		252.67
+113		Fernando López López		Morazán		Morazán Sur		Comercial		861.1		Marzo		2027		155.00
+114		Patricia Ramírez García		Chalatenango		Chalatenango Norte		Residencial		1196.8		Enero		2026		143.62
+115		Carmen Reyes Hernández		Sonsonate		Sonsonate Este		Residencial		1554.8		Octubre		2025		186.58
+116		Diana Martínez Rodríguez		La Libertad		La Libertad Centro		Residencial		727.5		Febrero		2025		87.30
+117		Claudia Castro Pérez		Santa Ana		Santa Ana Norte		Industrial		1072.2		Octubre		2025		268.05
+118		Ana Castro López		La Libertad		La Libertad Oeste		Industrial		648.4		Agosto		2025		162.10
+119		Marta Cruz Vásquez		Ahuachapán		Ahuachapán Sur		Industrial		1000.6		Julio		2027		250.15
+120		Andrés Pérez López		La Libertad		La Libertad Este		Residencial		633.8		Noviembre		2027		76.06
+121		Laura López García		Sonsonate		Sonsonate Oeste		Industrial		378.9		Agosto		2024		94.72
+122		Ana Flores Pérez		San Miguel		San Miguel Centro		Residencial		1022.8		Noviembre		2027		122.74
+123		Juan Ramírez Castro		San Miguel		San Miguel Oeste		Residencial		1591.6		Mayo		2026		190.99
+124		Patricia Ramírez López		San Vicente		San Vicente Norte		Residencial		1964.6		Enero		2024		235.75
+125		Jorge Flores Mendoza		Santa Ana		Santa Ana Centro		Residencial		956.6		Septiembre		2024		114.79
+126		Jorge Flores Rodríguez		Morazán		Morazán Norte		Comercial		1292.4		Marzo		2026		232.63
+127		Diana López Reyes		Morazán		Morazán Sur		Industrial		1477.5		Mayo		2024		369.38
+128		Sergio Mendoza Cruz		San Salvador		San Salvador Sur		Residencial		500.0		Junio		2026		60.00
+129		Patricia González Rodríguez		Ahuachapán		Ahuachapán Norte		Industrial		1441.7		Junio		2027		360.43
+130		Claudia Vásquez López		Sonsonate		Sonsonate Norte		Residencial		399.9		Noviembre		2026		47.99
+131		Carmen Reyes López		La Unión		La Unión Norte		Industrial		1119.4		Diciembre		2027		279.85
+132		Fernando Vásquez Pérez		Chalatenango		Chalatenango Centro		Industrial		764.2		Julio		2027		191.05
+133		José Ramírez Mendoza		La Libertad		La Libertad Costa		Industrial		1215.7		Marzo		2026		303.93
+134		Claudia Morales Hernández		Usulután		Usulután Este		Comercial		706.7		Noviembre		2024		127.21
+135		Juan Hernández Torres		Sonsonate		Sonsonate Centro		Comercial		405.6		Marzo		2025		73.01
+136		Juan López Pérez		Usulután		Usulután Oeste		Comercial		1577.3		Septiembre		2027		283.91
+137		María Vásquez Castro		Chalatenango		Chalatenango Sur		Industrial		1338.1		Marzo		2024		334.52
+138		Juan Reyes Flores		Santa Ana		Santa Ana Este		Comercial		377.5		Julio		2026		67.95
+139		Claudia Mendoza Martínez		Ahuachapán		Ahuachapán Centro		Residencial		339.1		Julio		2025		40.69
+140		Ana Mendoza Martínez		La Unión		La Unión Sur		Industrial		1684.6		Junio		2025		421.15
+141		Carmen Ramírez Hernández		San Miguel		San Miguel Norte		Residencial		191.2		Septiembre		2027		22.94
+142		Pedro Mendoza Flores		Usulután		Usulután Norte		Residencial		682.4		Julio		2025		81.89
+143		Laura García García		Ahuachapán		Ahuachapán Sur		Industrial		1371.4		Abril		2026		342.85
+144		Patricia Mendoza Flores		Sonsonate		Sonsonate Este		Industrial		1647.5		Junio		2025		411.88
+145		Juan López González		San Salvador		San Salvador Norte		Industrial		503.6		Junio		2024		125.90
+146		Andrés Reyes Martínez		San Miguel		San Miguel Centro		Residencial		771.4		Octubre		2024		92.57
+147		Andrés Vásquez Morales		Usulután		Usulután Este		Residencial		384.0		Abril		2026		46.08
+148		Jorge Ramírez Reyes		San Vicente		San Vicente Sur		Industrial		655.0		Octubre		2026		163.75
+149		Ricardo Mendoza Torres		Usulután		Usulután Oeste		Comercial		769.8		Octubre		2026		138.56
+150		Luis Reyes Mendoza		Cabañas		Cabañas Oeste		Residencial		1309.3		Marzo		2027		157.12
+151		María Cruz Vásquez		Usulután		Usulután Norte		Comercial		1305.9		Abril		2026		235.06
+152		José García Ramírez		Sonsonate		Sonsonate Oeste		Industrial		297.6		Abril		2027		74.40
+153		Miguel Vásquez Vásquez		San Miguel		San Miguel Oeste		Residencial		1846.5		Febrero		2025		221.58
+154		Luis Ramírez Martínez		La Unión		La Unión Norte		Comercial		715.6		Abril		2027		128.81
+155		Rosa González Flores		Usulután		Usulután Este		Comercial		1958.7		Diciembre		2025		352.57
+156		Marta Castro Pérez		San Salvador		San Salvador Oeste		Residencial		747.7		Diciembre		2024		89.72
+157		Luis Castro Morales		Morazán		Morazán Norte		Comercial		1967.0		Diciembre		2024		354.06
+158		José Mendoza Hernández		San Vicente		San Vicente Norte		Industrial		161.2		Febrero		2025		40.30
+159		Ana López Morales		Usulután		Usulután Oeste		Residencial		1766.9		Abril		2025		212.03
+160		Juan Reyes Hernández		Ahuachapán		Ahuachapán Norte		Residencial		1038.4		Agosto		2026		124.61
+161		Pedro López Pérez		San Miguel		San Miguel Norte		Comercial		1496.7		Octubre		2025		269.41
+162		Ana Castro Rodríguez		La Paz		La Paz Este		Residencial		1337.2		Junio		2024		160.46
+163		Miguel Reyes Ramírez		La Unión		La Unión Sur		Industrial		322.8		Abril		2025		80.70
+164		Luis González Torres		Morazán		Morazán Sur		Industrial		647.5		Abril		2025		161.88
+165		José Torres Cruz		San Salvador		San Salvador Este		Residencial		516.2		Mayo		2024		61.94
+166		Carlos Torres González		Morazán		Morazán Norte		Industrial		1398.9		Noviembre		2027		349.73
+167		Juan Cruz Morales		La Paz		La Paz Oeste		Industrial		458.2		Julio		2027		114.55
+168		María González Martínez		La Unión		La Unión Norte		Residencial		246.6		Agosto		2027		29.59
+169		Carmen Hernández García		San Salvador		San Salvador Centro		Industrial		1813.8		Marzo		2025		453.45
+170		Andrés Flores Torres		Santa Ana		Santa Ana Oeste		Comercial		85.5		Febrero		2026		15.39
+171		Laura González Torres		Cuscatlán		Cuscatlán Norte		Industrial		1471.5		Noviembre		2027		367.88
+172		Diana Rodríguez López		La Paz		La Paz Centro		Industrial		318.9		Octubre		2026		79.72
+173		Pedro Morales Mendoza		Usulután		Usulután Norte		Industrial		1746.1		Octubre		2026		436.52
+174		Luis García Ramírez		Morazán		Morazán Sur		Industrial		936.8		Febrero		2024		234.20
+175		Sergio Ramírez Reyes		Cuscatlán		Cuscatlán Sur		Residencial		1413.8		Mayo		2026		169.66
+176		Pedro Torres Hernández		San Miguel		San Miguel Centro		Industrial		259.7		Noviembre		2025		64.92
+177		Miguel Mendoza Castro		Sonsonate		Sonsonate Norte		Industrial		1970.5		Diciembre		2024		492.62
+178		Patricia López Ramírez		Santa Ana		Santa Ana Norte		Residencial		1244.0		Octubre		2026		149.28
+179		Diana López Morales		Usulután		Usulután Este		Comercial		626.5		Abril		2024		112.77
+180		Laura Vásquez Cruz		Cuscatlán		Cuscatlán Norte		Industrial		118.0		Abril		2026		29.50
+181		Claudia García Reyes		Santa Ana		Santa Ana Centro		Residencial		474.9		Noviembre		2025		56.99
+182		Laura Flores López		San Salvador		San Salvador Sur		Residencial		602.4		Julio		2026		72.29
+183		Juan Castro Reyes		Morazán		Morazán Norte		Residencial		65.2		Septiembre		2024		7.82
+184		Juan Reyes Castro		Sonsonate		Sonsonate Centro		Comercial		658.8		Enero		2025		118.58
+185		Claudia Ramírez Hernández		La Unión		La Unión Sur		Residencial		760.3		Marzo		2027		91.24
+186		Marta González García		Morazán		Morazán Sur		Comercial		1668.3		Enero		2025		300.29
+187		Ana López Pérez		Morazán		Morazán Norte		Industrial		1715.2		Septiembre		2024		428.80
+188		María González Ramírez		La Paz		La Paz Este		Comercial		1354.0		Septiembre		2026		243.72
+189		Luis Castro Mendoza		Santa Ana		Santa Ana Este		Residencial		1697.8		Octubre		2026		203.74
+190		Carmen Vásquez Morales		San Miguel		San Miguel Oeste		Industrial		1173.9		Septiembre		2025		293.48
+191		Luis García Flores		Morazán		Morazán Sur		Residencial		1024.1		Julio		2025		122.89
+192		Diana Mendoza Reyes		San Miguel		San Miguel Norte		Comercial		1682.3		Febrero		2025		492.62
+193		Marta Mendoza Morales		Santa Ana		Santa Ana Oeste		Residencial		773.6		Diciembre		2024		92.83
+194		Carmen Flores Mendoza		Usulután		Usulután Oeste		Comercial		119.3		Diciembre		2027		21.47
+195		Claudia Ramírez García		La Unión		La Unión Norte		Comercial		284.8		Septiembre		2027		51.26
+196		Fernando Rodríguez García		La Libertad		La Libertad Sur		Residencial		477.9		Noviembre		2025		57.35
+197		Luis Torres Castro		Chalatenango		Chalatenango Norte		Industrial		1507.0		Marzo		2024		376.75
+198		José Flores Torres		Cuscatlán		Cuscatlán Sur		Industrial		209.6		Junio		2027		52.40
+199		Jorge Cruz Flores		La Paz		La Paz Oeste		Comercial		806.4		Diciembre		2025		145.15
+200		Carlos Castro González		San Salvador		San Salvador Norte		Residencial		1807.4		Enero		2024		492.62
+201		Marvin Molina Martinez		La Libertad		La Libertad Norte		Residencial		0.0		Octubre		2026		117.00
+202		Diego Alexis Molina Martinez		San Miguel		San Miguel Centro		Industrial		0.0		Diciembre		2027		75.30
+215		Marvin Walberto Molina Hernandez		San Miguel		San Miguel Oeste		Residencial		154.0		Diciembre		2025		20.02
+265		Marvin Molina		Ahuachapán		Ahuachapán Centro		Comercial		56.0		Diciembre		2026		13.44
+789		Fabiola Giselle Saavedra		San Miguel		San Miguel Centro		Comercial		78542.0		Octubre		2025		18850.08
