@@ -29,6 +29,10 @@ Jennifer Alexandra Rivera Rodríguez RR26033
 */
 
 public class App {
+    //DECLARACION DE CONSTANTES
+    static final double TARIFA_RESIDENCIAL = 0.13;
+    static final double TARIFA_COMERCIAL = 0.24;
+    static final double TARIFA_INDUSTRIAL = 0.10;
     public static void main(String[] args) throws Exception {
         //INICIALIZACION DE VARIABLES
         Scanner sc = new Scanner(System.in);
@@ -861,13 +865,13 @@ public class App {
 
         switch (tipoTarifa) {
             case 1:
-                precioKwh = 0.13; // Tarifa Residencial
+                precioKwh = TARIFA_RESIDENCIAL; // Tarifa Residencial
                 break;
             case 2:
-                precioKwh = 0.24; // Tarifa Comercial
+                precioKwh = TARIFA_COMERCIAL; // Tarifa Comercial
                 break;
             case 3:
-                precioKwh = 0.10; // Tarifa Industrial
+                precioKwh = TARIFA_COMERCIAL; // Tarifa Industrial
                 break;
             default:
                 precioKwh = 0.0;
