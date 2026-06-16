@@ -204,3 +204,6 @@ CODIGO		NOMBRE		DEPARTAMENTO		MUNICIPIO		TIPO DE TARIFA		KILOVATIOS CONSUMIDOS		
 215		Marvin Walberto Molina Hernandez		San Miguel		San Miguel Oeste		Residencial		154.0		Diciembre		2025		20.02
 265		Marvin Molina		Ahuachapán		Ahuachapán Centro		Comercial		56.0		Diciembre		2026		13.44
 789		Fabiola Giselle Saavedra		San Miguel		San Miguel Centro		Comercial		78542.0		Octubre		2025		18850.08
+236		Marvin Molina		Ahuachapán		Ahuachapán Norte		Residencial		20365.0		Enero		2026		2647.45
+478		walber Molina		Ahuachapán		Ahuachapán Norte		Residencial		2654.0		Enero		2026		345.02
+456		Yesenia Molina		Ahuachapán		Ahuachapán Norte		Residencial		12545.0		Enero		2026		1630.85

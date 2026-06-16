@@ -89,6 +89,7 @@ public class App {
             break;
 
             case 3:
+                cantidad = LeerDatosArchivo(tarifa, mes, codigoCliente, anio, departamento,municipio, kConsumo, clientes, monto);
                 LeerDatosArchivo(tarifa, mes, codigoCliente, anio, departamento,municipio, kConsumo, clientes, monto);
                 System.out.println("Ingrese el codigo de cliente a buscar:\n");
                 String codigoB = sc.nextLine();
@@ -831,7 +832,7 @@ public class App {
         FileWriter fw = null;
         //Método enfocado a escribir datos de vectores en el archivo
         try{
-            File f = new File("GT17Grupo10_Clave05/DatosDePrueba.txt");
+            File f = new File("DatosDePrueba.txt");
             fw = new FileWriter(f);
             BufferedWriter bw = new BufferedWriter(fw);
 
